@@ -1,0 +1,26 @@
+{
+  "JavaScript": {
+    "title": "JavaScript Pro",
+    "description": "Built responsive web dashboards and integrated APIs seamlessly."
+  },
+  "React": {
+    "title": "React Developer",
+    "description": "Developed dynamic admin panels using React and Material UI."
+  },
+  "Firebase": {
+    "title": "Firebase Wizard",
+    "description": "Implemented easy auth flows and real-time analytics."
+  },
+  "Flutter": {
+    "title": "Flutter Creator",
+    "description": "Built hybrid apps with analytics integration."
+  },
+  "Supabase": {
+    "title": "Supabase Expert",
+    "description": "Connected React dashboards to Supabase with JWT auth."
+  },
+  "NodeJS": {
+    "title": "Backend Builder",
+    "description": "Built and optimized Node.js APIs with authentication."
+  }
+}
